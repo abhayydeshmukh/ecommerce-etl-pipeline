@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price
+P001,Wireless Earbuds,Electronics,59.99
+P002,Smartphone Case,electronics,14.99
+P003,Bluetooth Speaker,ELECTRONICS ,39.50
+P004,USB-C Charger,Electronics,$24.99
+P005,Laptop Stand,Electronics,34.00
+P006,Running Shoes,Footwear,79.00
+P007,Leather Sandals,Footwear,45.00
+P008,Cotton T-Shirt, clothing,19.99
+P009,Denim Jacket,Clothing,69.90
+P010,Yoga Pants,Clothing,34.50
+P011,Winter Hoodie,Clothing,49.99
+P012,Ceramic Mug Set,Home & Kitchen,22.00
+P013,Air Fryer,Home & Kitchen,$99.00
+P014,Cotton Bedsheet,Home & Kitchen,29.99
+P015,Knife Set,Home & Kitchen,54.00
+P016,Yoga Mat,Sports,25.00
+P017,Dumbbell Pair,Sports,
+P018,Water Bottle,Sports,12.99
+P019,Python Cookbook,Books,31.00
+P020,Data Engineering Handbook,Books,44.00

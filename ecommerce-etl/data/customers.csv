@@ -1,0 +1,64 @@
+customer_id,name,email,city,country,signup_date
+C001,Sneha Sharma,Sneha.Sharma1@example.com,New York,USA,2023-09-08
+C002,Olivia Singh,Olivia.Singh2@example.com,Mumbai,India,2024-11-23
+C003,Isha Patel,Isha.Patel3@example.com,Toronto,Canada,03/15/2023
+C004,  priya sharma ,Priya.Sharma4@example.com,Mumbai,India,2023-08-12
+C005,Olivia Khan,Olivia.Khan5@example.com,Toronto,Canada,2023-01-28
+C006,Isha Mehta,Isha.Mehta6@example.com,,UK,2024-03-05
+C007,Olivia Garcia,Olivia.Garcia7@example.com,Toronto,Canada,2023-10-12
+C008,AARAV WILSON,Aarav.Wilson8@example.com,Bengaluru,India,2024-03-08
+C009,Arjun Smith,,Bengaluru,India,2023-08-09
+C010,Arjun Patel,Arjun.Patel10@example.com,Mumbai,India,"Jun 4, 2023"
+C011,Sneha Johnson,SNEHA.JOHNSON11@EXAMPLE.COM,Austin,USA,2024-09-10
+C012,Mateo Wilson,Mateo.Wilson12@example.com,Pune,India,2024-04-15
+C013,Isha Patel,Isha.Patel13@example.com,,USA,2023-03-22
+C014,Isha Smith,Isha.Smith14@example.com,Toronto,Canada,2024-01-06
+C015,Ethan Mehta,Ethan.Mehta15@example.com,Mumbai,India,2023-02-16
+C016,Olivia Wilson,Olivia.Wilson16@example.com,New York,usa ,2023-03-23
+C017,Olivia Reddy,Olivia.Reddy17@example.com,Mumbai,India,2024-01-25
+C018,Mateo Garcia,Mateo.Garcia18@example.com,Austin,USA,2023-06-16
+C019,Ananya Johnson,Ananya.Johnson19@example.com,Delhi,India,2024-11-17
+C020,Mateo Davis,Mateo.Davis20@example.com,Mumbai,India,2024-09-15
+C021,Emma Khan,Emma.Khan21@example.com,,India,2023-06-17
+C022,Lucas Brown,Lucas.Brown22@example.com,New York,USA,2024-10-17
+C023,Isha Mehta,Isha.Mehta23@example.com,Austin,USA,2023-02-27
+C024,Olivia Reddy,Olivia.Reddy24@example.com,Pune,India,2023-11-20
+C025,James Smith,James.Smith25@example.com,Mumbai,India,2023-08-05
+C026,Ethan Taylor,Ethan.Taylor26@example.com,Austin,USA,2023-08-06
+C027,Mia Brown,Mia.Brown27@example.com,London,UK,2023-05-27
+C028,Mateo Singh,Mateo.Singh28@example.com,Delhi,India,2024-07-28
+C029,Isha Smith,Isha.Smith29@example.com,Toronto,Canada,2024-03-14
+C030,Ethan Brown,Ethan.Brown30@example.com,Austin,USA,2023-08-13
+C031,Liam Khan,,London,UK,2023-04-04
+C032,Priya Reddy,Priya.Reddy32@example.com,Mumbai,India,2023-06-06
+C033,Emma Wilson,Emma.Wilson33@example.com,Seattle,USA,2024-09-02
+C034,Rohan Brown,Rohan.Brown34@example.com,Seattle,USA,2024-09-02
+C035,Lucas Khan,Lucas.Khan35@example.com,New York,USA,2024-07-20
+C036,Aarav Miller,Aarav.Miller36@example.com,Mumbai,India,2024-11-29
+C037,Isha Wilson,Isha.Wilson37@example.com,New York,USA,2024-10-18
+C038,Arjun Patel,Arjun.Patel38@example.com,New York,USA,2024-03-21
+C039,Emma Garcia,Emma.Garcia39@example.com,Pune,India,2023-09-27
+C040,Vikram Wilson,Vikram.Wilson40@example.com,Bengaluru,India,2024-06-03
+C041,Sneha Reddy,Sneha.Reddy41@example.com,New York,USA,2024-10-16
+C042,Vikram Nair,Vikram.Nair42@example.com,Delhi,India,2023-06-06
+C043,Ananya Wilson,Ananya.Wilson43@example.com,Bengaluru,India,2024-07-06
+C044,Vikram Taylor,Vikram.Taylor44@example.com,Pune,India,2024-09-05
+C045,Arjun Garcia,Arjun.Garcia45@example.com,Pune,India,2023-04-25
+C046,Ananya Taylor,Ananya.Taylor46@example.com,New York,USA,2023-09-03
+C047,Priya Mehta,Priya.Mehta47@example.com,Toronto,Canada,2023-03-22
+C048,Rohan Davis,Rohan.Davis48@example.com,London,UK,2023-03-12
+C049,Isha Wilson,Isha.Wilson49@example.com,Bengaluru,India,2023-05-12
+C050,Mia Khan,Mia.Khan50@example.com,Bengaluru,India,2023-09-29
+C051,Vikram Reddy,Vikram.Reddy51@example.com,Toronto,Canada,2024-03-09
+C052,Noah Taylor,Noah.Taylor52@example.com,Manchester,UK,2023-07-25
+C053,Sofia Brown,Sofia.Brown53@example.com,Austin,USA,2024-03-24
+C054,Vikram Garcia,Vikram.Garcia54@example.com,Mumbai,India,2023-09-11
+C055,Olivia Patel,Olivia.Patel55@example.com,Austin,USA,2023-01-22
+C056,Ethan Khan,Ethan.Khan56@example.com,Delhi,India,2024-08-25
+C057,Olivia Sharma,Olivia.Sharma57@example.com,Mumbai,India,2024-10-08
+C058,Priya Mehta,Priya.Mehta58@example.com,Mumbai,India,2023-02-02
+C059,Arjun Patel,Arjun.Patel59@example.com,Manchester,UK,2023-09-01
+C060,Mateo Miller,Mateo.Miller60@example.com,London,UK,2023-08-08
+C002,Olivia Singh,Olivia.Singh2@example.com,Mumbai,India,2024-11-23
+C007,Olivia Garcia,Olivia.Garcia7@example.com,Toronto,Canada,2023-10-12
+C019,Ananya Johnson,Ananya.Johnson19@example.com,Delhi,India,2024-11-17

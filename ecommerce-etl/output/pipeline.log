@@ -1,0 +1,27 @@
+08:36:14 | INFO    | STEP 1/5  Extract
+08:36:14 | INFO    | Extracted customers.csv  -> 63 rows, 6 columns
+08:36:14 | INFO    | Extracted products.csv   -> 20 rows, 4 columns
+08:36:14 | INFO    | Extracted sales.csv      -> 518 rows, 8 columns
+08:36:14 | INFO    | STEP 2/5  Clean
+08:36:14 | INFO    | Cleaned customers: 63 -> 60 rows
+08:36:14 | WARNING | Filled 1 missing product price(s) with category median
+08:36:14 | INFO    | Cleaned products: 20 -> 20 rows
+08:36:14 | WARNING | Dropping 15 invalid sales rows (missing=12, bad qty=10, unknown customer=2, unknown product=3)
+08:36:14 | INFO    | Cleaned sales: 518 -> 485 rows
+08:36:14 | INFO    | STEP 3/5  Transform
+08:36:14 | INFO    | Added derived columns (gross, discount, total, order_month)
+08:36:14 | INFO    | Merged sales + customers + products -> 485 rows, 17 columns
+08:36:14 | INFO    | STEP 4/5  Load into PostgreSQL
+08:36:14 | INFO    | Database tables are ready
+08:36:14 | INFO    | Loaded customers: 60 rows sent, 0 new, 60 already existed
+08:36:14 | INFO    | Loaded products : 20 rows sent, 0 new, 20 already existed
+08:36:14 | INFO    | Loaded sales    : 485 rows sent, 0 new, 485 already existed
+08:36:14 | INFO    | STEP 5/5  Analyse and visualise
+08:36:14 | INFO    | Query 'total_revenue' returned 1 rows
+08:36:14 | INFO    | Query 'monthly_sales' returned 12 rows
+08:36:14 | INFO    | Query 'top_products' returned 10 rows
+08:36:14 | INFO    | Query 'top_customers' returned 10 rows
+08:36:14 | INFO    | Query 'category_revenue' returned 6 rows
+08:36:14 | INFO    | Saved chart: monthly_revenue.png
+08:36:14 | INFO    | Saved chart: top_products.png
+08:36:14 | INFO    | Pipeline finished successfully. Check the output/ folder.
